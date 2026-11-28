@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-28",
+  "paper": true,
+  "results": [
+    {
+      "index": 1,
+      "symbol": "AAPL",
+      "side": "buy",
+      "amount": "$1,000",
+      "value_usd": 1000.0,
+      "fingerprint": "d3e04d2317030c3a",
+      "verdict": "PASS",
+      "reasons": [],
+      "warnings": []
+    },
+    {
+      "index": 2,
+      "symbol": "AXP",
+      "side": "buy",
+      "amount": "$894",
+      "value_usd": 894.0,
+      "fingerprint": "6d567eef1c813852",
+      "verdict": "PASS",
+      "reasons": [],
+      "warnings": []
+    },
+    {
+      "index": 3,
+      "symbol": "GOOGL",
+      "side": "buy",
+      "amount": "$659",
+      "value_usd": 659.0,
+      "fingerprint": "aea97b7fa311b156",
+      "verdict": "PASS",
+      "reasons": [],
+      "warnings": []
+    },
+    {
+      "index": 4,
+      "symbol": "KO",
+      "side": "buy",
+      "amount": "$567",
+      "value_usd": 567.0,
+      "fingerprint": "1094248777075613",
+      "verdict": "PASS",
+      "reasons": [],
+      "warnings": []
+    },
+    {
+      "index": 5,
+      "symbol": "BAC",
+      "side": "buy",
+      "amount": "$480",
+      "value_usd": 480.0,
+      "fingerprint": "ca08f5a2dc109527",
+      "verdict": "PASS",
+      "reasons": [],
+      "warnings": []
+    }
+  ],
+  "pass": 5,
+  "block": 0,
+  "warnings": [],
+  "cash_after": 400.0,
+  "checked_at": "2026-11-28T10:52:44",
+  "orders_file": "trader/orders.json"
+}

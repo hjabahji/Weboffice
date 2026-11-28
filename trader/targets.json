@@ -1,11 +1,42 @@
 {
-  "source": "Berkshire Hathaway Inc 13F-HR, Q2 2026 (period 2026-06-30, filed 2026-08-14, accession 0001193125-26-352200), top 5 renormalised",
+  "source": "Berkshire Hathaway Inc 13F-HR, Q2 2026 (period 2026-06-30, filed 2026-08-14, accession 0001193125-26-352200), top 5 renormalised; plus NVIDIA at 20% added by user, other five scaled to 80%",
   "as_of": "2026-06-30",
   "weights": [
-    {"ticker": "AAPL", "name": "Apple", "weight": 30.67, "pct_of_13f": 22.04},
-    {"ticker": "AXP", "name": "American Express", "weight": 23.85, "pct_of_13f": 17.14},
-    {"ticker": "GOOGL", "name": "Alphabet", "weight": 17.56, "pct_of_13f": 12.62},
-    {"ticker": "KO", "name": "Coca-Cola", "weight": 15.11, "pct_of_13f": 10.86},
-    {"ticker": "BAC", "name": "Bank of America", "weight": 12.80, "pct_of_13f": 9.20}
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "weight": 20.0,
+      "note": "added by user at 20%, not in the 13F"
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "weight": 24.536,
+      "pct_of_13f": 22.04
+    },
+    {
+      "ticker": "AXP",
+      "name": "American Express",
+      "weight": 19.08,
+      "pct_of_13f": 17.14
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "weight": 14.048,
+      "pct_of_13f": 12.62
+    },
+    {
+      "ticker": "KO",
+      "name": "Coca-Cola",
+      "weight": 12.088,
+      "pct_of_13f": 10.86
+    },
+    {
+      "ticker": "BAC",
+      "name": "Bank of America",
+      "weight": 10.24,
+      "pct_of_13f": 9.2
+    }
   ]
 }

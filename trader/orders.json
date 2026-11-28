@@ -1,50 +1,58 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-11-28T10:51:38",
+  "created_at": "2026-11-28T10:54:12",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "Berkshire Hathaway Inc 13F-HR, Q2 2026 (period 2026-06-30, filed 2026-08-14, accession 0001193125-26-352200), top 5 renormalised",
+  "source": "Berkshire Hathaway Inc 13F-HR, Q2 2026 (period 2026-06-30, filed 2026-08-14, accession 0001193125-26-352200), top 5 renormalised; plus NVIDIA at 20% added by user, other five scaled to 80%",
   "orders": [
     {
       "symbol": "AAPL",
       "side": "buy",
-      "notional": "1000",
+      "notional": "883",
       "type": "market",
       "time_in_force": "day",
-      "why": "30.67% of the stock sleeve, copying Berkshire Hathaway Inc 13F-HR, Q2 2026 (period 2026-06-30, filed 2026-08-14, accession 0001193125-26-352200), top 5 renormalised; capped at 25% of the $4,000 budget"
+      "why": "24.54% of the stock sleeve, copying Berkshire Hathaway Inc 13F-HR, Q2 2026 (period 2026-06-30, filed 2026-08-14, accession 0001193125-26-352200), top 5 renormalised; plus NVIDIA at 20% added by user, other five scaled to 80%"
+    },
+    {
+      "symbol": "NVDA",
+      "side": "buy",
+      "notional": "720",
+      "type": "market",
+      "time_in_force": "day",
+      "why": "20.00% of the stock sleeve, copying Berkshire Hathaway Inc 13F-HR, Q2 2026 (period 2026-06-30, filed 2026-08-14, accession 0001193125-26-352200), top 5 renormalised; plus NVIDIA at 20% added by user, other five scaled to 80%"
     },
     {
       "symbol": "AXP",
       "side": "buy",
-      "notional": "894",
+      "notional": "687",
       "type": "market",
       "time_in_force": "day",
-      "why": "23.85% of the stock sleeve, copying Berkshire Hathaway Inc 13F-HR, Q2 2026 (period 2026-06-30, filed 2026-08-14, accession 0001193125-26-352200), top 5 renormalised"
+      "why": "19.08% of the stock sleeve, copying Berkshire Hathaway Inc 13F-HR, Q2 2026 (period 2026-06-30, filed 2026-08-14, accession 0001193125-26-352200), top 5 renormalised; plus NVIDIA at 20% added by user, other five scaled to 80%"
     },
     {
       "symbol": "GOOGL",
       "side": "buy",
-      "notional": "659",
+      "notional": "506",
       "type": "market",
       "time_in_force": "day",
-      "why": "17.56% of the stock sleeve, copying Berkshire Hathaway Inc 13F-HR, Q2 2026 (period 2026-06-30, filed 2026-08-14, accession 0001193125-26-352200), top 5 renormalised"
+      "why": "14.05% of the stock sleeve, copying Berkshire Hathaway Inc 13F-HR, Q2 2026 (period 2026-06-30, filed 2026-08-14, accession 0001193125-26-352200), top 5 renormalised; plus NVIDIA at 20% added by user, other five scaled to 80%"
     },
     {
       "symbol": "KO",
       "side": "buy",
-      "notional": "567",
+      "notional": "435",
       "type": "market",
       "time_in_force": "day",
-      "why": "15.11% of the stock sleeve, copying Berkshire Hathaway Inc 13F-HR, Q2 2026 (period 2026-06-30, filed 2026-08-14, accession 0001193125-26-352200), top 5 renormalised"
+      "why": "12.09% of the stock sleeve, copying Berkshire Hathaway Inc 13F-HR, Q2 2026 (period 2026-06-30, filed 2026-08-14, accession 0001193125-26-352200), top 5 renormalised; plus NVIDIA at 20% added by user, other five scaled to 80%"
     },
     {
       "symbol": "BAC",
       "side": "buy",
-      "notional": "480",
+      "notional": "369",
       "type": "market",
       "time_in_force": "day",
-      "why": "12.80% of the stock sleeve, copying Berkshire Hathaway Inc 13F-HR, Q2 2026 (period 2026-06-30, filed 2026-08-14, accession 0001193125-26-352200), top 5 renormalised"
+      "why": "10.24% of the stock sleeve, copying Berkshire Hathaway Inc 13F-HR, Q2 2026 (period 2026-06-30, filed 2026-08-14, accession 0001193125-26-352200), top 5 renormalised; plus NVIDIA at 20% added by user, other five scaled to 80%"
     }
   ]
 }

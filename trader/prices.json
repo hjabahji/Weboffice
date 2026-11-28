@@ -1,5 +1,45 @@
 {
-  "as_of": "2026-10-13",
-  "source": "Yahoo Finance chart API (query1.finance.yahoo.com/v8/finance/chart), regularMarketPrice at the 2026-10-13 close",
-  "prices": {"AAPL": 341.27, "AXP": 309.84, "GOOGL": 353.78, "KO": 90.11, "BAC": 53.96}
+  "as_of": "2026-11-28T12:20:43Z",
+  "source": "yahoo",
+  "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills.",
+  "prices": {
+    "AAPL": 358.54,
+    "AXP": 316.4,
+    "GOOGL": 274.96,
+    "KO": 97.4,
+    "BAC": 49.07,
+    "NVDA": 150.49
+  },
+  "detail": {
+    "NVDA": {
+      "prev_close": 149.3,
+      "time": "2026-11-27T18:00:00Z",
+      "source": "yahoo"
+    },
+    "AAPL": {
+      "prev_close": 355.58,
+      "time": "2026-11-27T18:00:01Z",
+      "source": "yahoo"
+    },
+    "AXP": {
+      "prev_close": 312.39,
+      "time": "2026-11-27T18:01:26Z",
+      "source": "yahoo"
+    },
+    "GOOGL": {
+      "prev_close": 273.1,
+      "time": "2026-11-27T18:00:01Z",
+      "source": "yahoo"
+    },
+    "KO": {
+      "prev_close": 97.59,
+      "time": "2026-11-27T18:00:02Z",
+      "source": "yahoo"
+    },
+    "BAC": {
+      "prev_close": 48.54,
+      "time": "2026-11-27T18:00:02Z",
+      "source": "yahoo"
+    }
+  }
 }
